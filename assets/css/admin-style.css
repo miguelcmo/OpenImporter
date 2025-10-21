@@ -1,0 +1,64 @@
+.ic-wrap {
+    max-width: 900px;
+}
+
+.ic-wrap table.form-table th {
+    width: 220px;
+}
+
+.ic-wrap .button-secondary {
+    margin-bottom: 20px;
+}
+
+.ic-wrap .notice {
+    margin: 20px 0;
+    padding: 12px;
+}
+
+.ic-wrap h2 {
+    margin-top: 30px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.ic-wrap ul {
+    list-style: none;
+    padding: 0;
+    background: #f9f9f9;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    padding: 15px 20px;
+}
+
+.ic-wrap ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: 14px;
+}
+
+.ic-wrap ul li:last-child {
+    border-bottom: none;
+}
+
+.ic-wrap ul li strong {
+    color: #23282d;
+}
+
+.ic-wrap .dashicons {
+    vertical-align: middle;
+}
+
+.ic-wrap .notice.inline {
+    margin: 20px 0;
+    padding: 15px;
+}
+
+.ic-wrap .notice ol {
+    margin: 10px 0 10px 20px;
+    list-style: decimal;
+}
+
+.ic-wrap .notice ol li {
+    padding: 5px 0;
+    border-bottom: none;
+}
